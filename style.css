@@ -1,0 +1,467 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* ===== Базові стилі ===== */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow-x: hidden; /* уникаємо горизонтального скролу */
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ===== Шрифти заголовків ===== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', serif;
+    color: #334155;
+    text-align: center;
+}
+
+/* ===== Header — flex-колонка ===== */
+header {
+    background-color: #F8FAFC;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    width: 100%;
+}
+
+header h1 {
+    color: #334155;
+    margin: 0 0 20px 0;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+/* ===== Навігація — flex ===== */
+nav {
+    background-color: #334155;
+    padding: 10px 20px;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 860px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    /* FLEX — пункт 3 завдання */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li {
+    /* flex-item */
+    display: flex;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    white-space: nowrap;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+/* ===== Контейнер main ===== */
+main.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 40px;
+    width: 100%;
+}
+
+/* ===== Підзаголовки ===== */
+.subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+/* ===== Таблиця ===== */
+table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 100%;
+}
+
+table th, table td {
+    border: 1px solid #334155;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #334155;
+    color: #ffffff;
+    font-family: 'Merriweather', serif;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #F8FAFC;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+/* ===== Зображення ===== */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Списки ===== */
+ul, ol {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+ul li::before {
+    content: "– ";
+    color: #334155;
+    font-weight: bold;
+}
+
+ol li {
+    margin-bottom: 6px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #334155;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    width: 100%;
+}
+
+/* ===== Робоча група — flex-сітка (пункт 3) ===== */
+.team-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+    margin: 20px 0;
+}
+
+.author-card {
+    background-color: #F8FAFC;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    /* flex-контейнер всередині картки */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.author-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #334155;
+    flex-shrink: 0;
+}
+
+.author-card .author-name {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: #334155;
+    margin: 0;
+}
+
+.author-card .author-role {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* ===== Форма зворотного зв'язку ===== */
+.form-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #F8FAFC;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 30px;
+    width: 100%;
+}
+
+.form-wrapper h3 {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+    background: #fff;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid #334155;
+}
+
+.form-submit {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #334155;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: 'Merriweather', serif;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.form-submit:hover {
+    background-color: #475569;
+}
+
+/* ===== iframe обгортка ===== */
+.iframe-wrapper {
+    margin: 16px 0 24px;
+    width: 100%;
+}
+
+.iframe-wrapper iframe {
+    width: 100%;
+    display: block;
+}
+
+/* =========================================================
+   МЕДІАЗАПИТИ — адаптив до 768px (лаб. 4)
+   ========================================================= */
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    nav ul li a {
+        font-size: 0.8rem;
+        padding: 5px 8px;
+    }
+
+    main.container {
+        padding: 15px 16px;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    table th, table td {
+        padding: 6px 8px;
+    }
+
+    .team-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .author-card {
+        width: 90%;
+        max-width: 340px;
+    }
+
+    .form-wrapper {
+        padding: 20px 16px;
+    }
+
+    .iframe-wrapper iframe {
+        height: 320px;
+    }
+}
+
+/* =========================================================
+   МЕДІАЗАПИТИ — адаптив до 375px (лаб. 6)
+   ========================================================= */
+@media (max-width: 375px) {
+    /* Header */
+    header {
+        height: auto;
+        padding: 12px 10px;
+    }
+
+    header h1 {
+        font-size: 1.1rem;
+        margin-bottom: 12px;
+    }
+
+    /* Навігація — вертикальна колонка на 375px */
+    nav {
+        padding: 8px 10px;
+        border-radius: 4px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+        font-size: 0.85rem;
+        padding: 8px 12px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    /* Main container */
+    main.container {
+        padding: 12px 10px;
+    }
+
+    /* Підзаголовки */
+    .subtitle {
+        font-size: 0.95rem;
+    }
+
+    /* Таблиця — горизонтальний скрол тільки в таблиці */
+    .table-scroll {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        width: 100%;
+    }
+
+    table {
+        font-size: 0.78rem;
+        min-width: 320px;
+    }
+
+    table th, table td {
+        padding: 5px 6px;
+    }
+
+    /* Картки авторів — на всю ширину */
+    .team-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .author-card {
+        width: 100%;
+        max-width: 100%;
+        padding: 14px;
+    }
+
+    .author-card img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .author-card .author-name {
+        font-size: 0.88rem;
+    }
+
+    .author-card .author-role {
+        font-size: 0.78rem;
+    }
+
+    /* Форма */
+    .form-wrapper {
+        padding: 14px 10px;
+        margin: 12px 0;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 0.88rem;
+        padding: 7px 10px;
+    }
+
+    .form-submit {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    /* iframe */
+    .iframe-wrapper iframe {
+        height: 260px;
+    }
+
+    /* Заголовки */
+    h1 { font-size: 1.1rem; }
+    h2 { font-size: 1rem; }
+    h3 { font-size: 0.95rem; }
+
+    /* Footer */
+    footer {
+        font-size: 0.8rem;
+        padding: 12px 10px;
+    }
+}

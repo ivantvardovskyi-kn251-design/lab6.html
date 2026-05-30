@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Метрологія та вимірювальна техніка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Метрологія та вимірювальна техніка</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="competencies.html">Компетентності</a></li>
+            <li><a href="components.html">Компоненти</a></li>
+            <li><a href="graph.html">Схема</a></li>
+            <li><a href="team.html">Робоча група</a></li>
+            <li><a href="reports.html">Звіти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+    <p class="subtitle">Рівень вищої освіти: другий (магістерський)</p>
+    <p class="subtitle">Галузь знань: G Інженерія, виробництво та будівництво</p>
+    <p class="subtitle">Спеціальність: G6 Інформаційно-вимірювальні технології</p>
+    <p class="subtitle">Група: МТТ-М-2025. Виконав: Твардовський Іван</p>
+
+    <h2>Мета освітньої програми</h2>
+    <p>
+        Надати освіту в області інформаційно-вимірювальних технологій, створення
+        інформаційно-вимірювальних комплексів, нормативного та приладового забезпечення
+        процесів калібрування засобів вимірювальної техніки, контролю якості та оцінки
+        відповідності продукції, що забезпечує широкий доступ до працевлаштування,
+        підготувати студентів із особливим інтересом до певних областей
+        інформаційно-вимірювальних технологій для подальшого навчання з метою здобуття
+        ступеня доктора філософії.
+    </p>
+
+    <!-- Пункт 3: iframe з PDF освітньої програми з Google Drive -->
+    <h2>Освітня програма (PDF)</h2>
+    <div class="iframe-wrapper">
+        <iframe
+            src="https://drive.google.com/file/d/1YOUR_FILE_ID_HERE/preview"
+            title="Освітня програма МТТ PDF"
+            width="100%"
+            height="480"
+            style="border: 1px solid #334155; border-radius: 6px;">
+        </iframe>
+    </div>
+    <p style="text-align:center; font-size:0.85rem; color:#64748b;">
+        ⚠️ Замініть посилання в iframe на реальне посилання Google Drive з PDF освітньої програми.<br>
+        Формат посилання: <code>https://drive.google.com/file/d/&lt;FILE_ID&gt;/preview</code>
+    </p>
+
+    <!-- Пункт 4: YouTube-відео про ІФНТУНГ -->
+    <h2>Відео про ІФНТУНГ</h2>
+    <div class="iframe-wrapper">
+        <iframe
+            width="100%"
+            height="400"
+            src="https://www.youtube.com/embed/EZyOJfsFepg"
+            title="ІФНТУНГ — відео"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="border-radius: 6px;">
+        </iframe>
+    </div>
+
+    <!-- Форма зворотного зв'язку (варіант 3) -->
+    <h2>Заявка на вступ</h2>
+    <div class="form-wrapper">
+        <h3>Подати заявку на вступ</h3>
+        <form>
+            <div class="form-group">
+                <label for="fullname">ПІБ</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Іваненко Іван Іванович" required>
+            </div>
+            <div class="form-group">
+                <label for="birthdate">Дата народження</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+            </div>
+            <div class="form-group">
+                <label for="specialty">Спеціальність</label>
+                <select id="specialty" name="specialty" required>
+                    <option value="" disabled selected>Оберіть спеціальність</option>
+                    <option value="g6">G6 Інформаційно-вимірювальні технології</option>
+                    <option value="122">122 Комп'ютерні науки</option>
+                    <option value="151">151 Автоматизація та комп'ютерно-інтегровані технології</option>
+                    <option value="153">153 Мікро- та наносистемна техніка</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="cv">Завантажити документи (PDF або JPG)</label>
+                <input type="file" id="cv" name="cv" accept=".pdf,.jpg">
+            </div>
+            <button type="submit" class="form-submit">Подати заявку</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>Твардовський Іван &copy; ІФНТУНГ, 2026 р.</p>
+</footer>
+
+</body>
+</html>
